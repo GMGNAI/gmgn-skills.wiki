@@ -1,6 +1,6 @@
 [← Back to Home](Home)
 
-# gmgn-openapi Documentation
+# Overview
 
 ## Response Format
 
