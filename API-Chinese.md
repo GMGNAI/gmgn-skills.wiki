@@ -1,3 +1,5 @@
+[← 返回首页](Home-Chinese)
+
 # gmgn-openapi 文档
 
 ## 响应格式
