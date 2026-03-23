@@ -47,6 +47,4 @@ message = "{sub_path}:{sorted_query_string}:{request_body}:{timestamp}"
 - `RSA-SHA256`: `RSA_PKCS1_PSS_Sign(privateKey, SHA256(message))`
 - `Ed25519`: `Ed25519Sign(privateKey, message)`
 
----
 
-> For auth implementation details, observability metrics, and test requirements, see [docs/dev.md](../dev.md).
