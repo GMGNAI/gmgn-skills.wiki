@@ -186,7 +186,7 @@
 | `chain`   | 是  | sol / bsc / base |
 | `address` | 是  | Token 合约地址       |
 
-**响应：** 标准信封，`data` 为主池子信息。字段同上方 [PoolInfo 字段](#poolinfo-字段)。
+**响应：** 标准信封，`data` 为主池子信息。字段同上方 PoolInfo 字段。
 
 ---
 
