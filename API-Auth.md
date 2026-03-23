@@ -1,3 +1,5 @@
+[← Back to Home](Home)
+
 # Authentication Specification
 
 ## 1. Authentication Modes
