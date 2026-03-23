@@ -186,7 +186,7 @@ Query the main pool information for a token.
 | `chain`   | Yes      | sol / bsc / base     |
 | `address` | Yes      | Token contract address |
 
-**Response:** Standard envelope; `data` is the main pool info. Fields are the same as [PoolInfo Fields](#poolinfo-fields) above.
+**Response:** Standard envelope; `data` is the main pool info.
 
 ---
 
