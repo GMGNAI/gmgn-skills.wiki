@@ -1,3 +1,5 @@
+[← Back to Home](Home)
+
 # Trade Endpoints
 
 Requires API Key authentication + wallet binding verification (critical auth: standard auth + signature verification). See [docs/auth.md](API-Auth).
