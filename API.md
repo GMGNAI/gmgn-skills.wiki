@@ -110,7 +110,7 @@ See [docs/api/trade.md](API-Trade).
 
 ## Rate Limiting
 
-Three dimensions are evaluated independently; hitting any one returns 429. See [v1-requirements.md](v1-requirements.md) for detailed configuration.
+Three dimensions are evaluated independently; hitting any one returns 429. 
 
 | Dimension        | Endpoint Group | Default Threshold (configurable) |
 | ---------------- | -------------- | -------------------------------- |
