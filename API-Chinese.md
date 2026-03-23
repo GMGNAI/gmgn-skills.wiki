@@ -1,6 +1,6 @@
 [← 返回首页](Home-Chinese)
 
-# gmgn-openapi 文档
+# 概览
 
 ## 响应格式
 
