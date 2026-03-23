@@ -10,9 +10,9 @@ GMGN OpenAPI provides programmatic access to on-chain token data, market analyti
 
 | Page | Description |
 | --- | --- |
-| [API](API) | Overview: response envelope format, endpoint categories, authentication summary, rate limiting rules, and full error code reference |
-| [API-Auth](API-Auth) | Authentication specification: standard auth vs. critical auth modes, required headers and query parameters, signature message format and signing algorithms |
-| [API-Token](API-Token) | Token endpoints: query token basic info (price, supply, holders, social links, risk scores), main pool details, and security information (honeypot, taxes, lock status) |
-| [API-Market](API-Market) | Market data endpoints: K-line (OHLCV) candlestick data, top traders and top holders for a token, and trending token swap rankings with filter/sort options |
-| [API-Trade](API-Trade) | Trade endpoints: submit a swap transaction, get a swap quote without executing, and query order status; covers per-chain fee fields, slippage options, and MEV protection |
-| [API-User](API-User) | User wallet endpoints: list bound wallets and balances, query all token holdings with PnL stats, retrieve transaction activity history, wallet performance statistics, and single token balance |
+| [Overview](API) | Response envelope format, endpoint categories, authentication summary, rate limiting rules, and full error code reference |
+| [Authentication](API-Auth) | Standard auth vs. critical auth modes, required headers and query parameters, signature message format and signing algorithms |
+| [Token](API-Token) | Query token basic info (price, supply, holders, social links, risk scores), main pool details, and security information (honeypot, taxes, lock status) |
+| [Market Data](API-Market) | K-line (OHLCV) candlestick data, top traders and top holders for a token, and trending token swap rankings with filter/sort options |
+| [Trade](API-Trade) | Submit a swap transaction, get a swap quote without executing, and query order status; covers per-chain fee fields, slippage options, and MEV protection |
+| [User & Wallet](API-User) | List bound wallets and balances, query all token holdings with PnL stats, retrieve transaction activity history, wallet performance statistics, and single token balance |
