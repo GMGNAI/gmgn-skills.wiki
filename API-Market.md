@@ -223,7 +223,7 @@ Query Swap Rank (trending token rankings).
 | Parameter   | Required | Default                                                  | Description                                                                                   |
 | ----------- | -------- | -------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
 | `chain`     | Yes      | —                                                        | `sol` / `bsc` / `base`                                                                        |
-| `interval`  | No       | `1h`                                                     | Statistics time window: `1h` / `3h` / `6h` / `24h`; defaults to `1h`                        |
+| `interval`  | No       | `1h`                                                     | Statistics time window: `1m` / `5m` / `1h` / `3h` / `24h`; defaults to `1h`                        |
 | `limit`     | No       | `10`                                                     | Number of results; range 1~100                                                                |
 | `order_by`  | No       | `default`                                                | Sort field; see options below                                                                 |
 | `direction` | No       | `desc`                                                   | Sort direction: `asc` / `desc`                                                                |
