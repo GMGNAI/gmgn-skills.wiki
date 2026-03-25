@@ -65,6 +65,7 @@
 | `rug`   | object | Rug 历史风险，见下方 **RugInfo 字段**（可选）      |
 | `vote`  | object | 社区投票，见下方 **VoteInfo 字段**（可选）         |
 | `stat`  | object | 持有人统计，见下方 **TokenStatInfo 字段**（可选）   |
+| `wallet_tags_stat` | object | 钱包标签统计，见下方 **WalletTagsStatInfo 字段**（可选） |
 
 **PoolInfo 字段**
 
@@ -176,6 +177,20 @@
 | `dev_team_hold_rate`               | string | 开发团队持仓占比     |
 | `creator_hold_rate`                | string | 创建者持仓占比      |
 | `creator_token_balance`            | string | 创建者 Token 余额 |
+
+**WalletTagsStatInfo 字段**
+
+| 字段                   | 类型  | 说明         |
+| -------------------- | --- | ---------- |
+| `smart_wallets`      | int | 聪明钱包数量     |
+| `fresh_wallets`      | int | 新钱包数量      |
+| `renowned_wallets`   | int | 知名钱包数量     |
+| `creator_wallets`    | int | 创建者钱包数量    |
+| `sniper_wallets`     | int | 狙击钱包数量     |
+| `rat_trader_wallets` | int | 老鼠仓钱包数量    |
+| `whale_wallets`      | int | 巨鲸钱包数量     |
+| `top_wallets`        | int | Top 钱包数量   |
+| `bundler_wallets`    | int | 捆绑交易钱包数量   |
 
 ---
 
