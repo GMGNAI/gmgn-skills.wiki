@@ -16,3 +16,4 @@ GMGN OpenAPI provides programmatic access to on-chain token data, market analyti
 | [Market Data](API-Market) | Trending tokens with filter/sort options, K-line (OHLCV) candlestick data, top traders and top holders for a token|
 | [Trade](API-Trade) | Submit a swap transaction, get a swap quote without executing, and query order status; covers per-chain fee fields, slippage options, and MEV protection |
 | [User & Wallet](API-User) | List bound wallets and balances, query all token holdings with PnL stats, retrieve transaction activity history, wallet performance statistics, and single token balance |
+| [Trenches](API-Trenches) | Query new tokens in the trenches (New created, Almost bonded, Migrated) |
