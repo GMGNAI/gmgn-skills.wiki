@@ -16,3 +16,4 @@ GMGN OpenAPI 提供对多条区块链（Solana、BSC、Base）上链上 Token �
 | [市场数据](API-Market-Chinese) | 热门代币 Swap 排行榜（支持多维过滤与排序）、K 线（OHLCV）数据、Token 的 Top 交易者与 Top 持有人查询 |
 | [交易接口](API-Trade-Chinese) | 提交兑换交易、获取兑换报价（不提交上链）、查询订单状态；含各链 Fee 字段说明、滑点选项与防 MEV 配置 |
 | [用户接口](API-User-Chinese) | 查询绑定钱包列表及余额、钱包全量 Token 持仓与 PnL 统计、交易活动记录、钱包统计数据、单 Token 余额查询 |
+| [三栏战壕接口](API-Trenches-Chinese) | 查询三栏战壕新币流（内盘新创建、即将打满、已开外盘） |
