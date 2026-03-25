@@ -65,6 +65,7 @@ Query token basic information, including metadata, price, social links, risk ass
 | `rug`   | object | Historical rug risk; see **RugInfo Fields** below (optional)            |
 | `vote`  | object | Community votes; see **VoteInfo Fields** below (optional)               |
 | `stat`  | object | Holder statistics; see **TokenStatInfo Fields** below (optional)        |
+| `wallet_tags_stat` | object | Wallet tag statistics; see **WalletTagsStatInfo Fields** below (optional) |
 
 **PoolInfo Fields**
 
@@ -176,6 +177,21 @@ Field suffixes by time window: `_1m` / `_5m` / `_1h` / `_6h` / `_24h`.
 | `dev_team_hold_rate`               | string | Dev team holding percentage              |
 | `creator_hold_rate`                | string | Creator holding percentage               |
 | `creator_token_balance`            | string | Creator token balance                    |
+
+**WalletTagsStatInfo Fields**
+
+| Field                | Type | Description                     |
+| -------------------- | ---- | ------------------------------- |
+| `smart_wallets`      | int  | Number of smart wallets         |
+| `fresh_wallets`      | int  | Number of fresh wallets         |
+| `renowned_wallets`   | int  | Number of renowned wallets      |
+| `creator_wallets`    | int  | Number of creator wallets       |
+| `sniper_wallets`     | int  | Number of sniper wallets        |
+| `rat_trader_wallets` | int  | Number of rat trader wallets    |
+| `whale_wallets`      | int  | Number of whale wallets         |
+| `top_wallets`        | int  | Number of top wallets           |
+| `bundler_wallets`    | int  | Number of bundler wallets       |
+
 
 ---
 
