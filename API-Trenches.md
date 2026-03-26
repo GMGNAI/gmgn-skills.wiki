@@ -10,7 +10,7 @@ Requires API Key authentication (standard auth). See [docs/auth.md](API-Auth).
 
 ---
 
-### GET /v1/trenches
+### POST /v1/trenches
 
 Query new tokens in the trenches (New created, Almost bonded, Migrated)
 
