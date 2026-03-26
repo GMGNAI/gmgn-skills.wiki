@@ -31,8 +31,8 @@
 | `high`   | string | 最高价（USD）              |
 | `low`    | string | 最低价（USD）              |
 | `close`  | string | 收盘价（USD）              |
-| `volume` | string | 成交量（Token 数量）         |
-| `amount` | string | 成交额（USD）              |
+| `volume` | string | 成交额（USD）         |
+| `amount` | string | 成交量（Token 数量）              |
 | `source` | string | 数据来源池类型，固定为 `"tpool"` |
 
 ```json
