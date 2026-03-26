@@ -31,8 +31,8 @@ Query token K-line (candlestick) data.
 | `high`   | string | High price (USD)                         |
 | `low`    | string | Low price (USD)                          |
 | `close`  | string | Close price (USD)                        |
-| `volume` | string | Trading volume (token amount)            |
-| `amount` | string | Trading amount (USD)                     |
+| `volume` | string | Trading amount (USD)             |
+| `amount` | string | Trading volume (token amount)                  |
 | `source` | string | Data source pool type, fixed as `"tpool"` |
 
 ```json
