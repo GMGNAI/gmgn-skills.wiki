@@ -10,7 +10,7 @@ Requires API Key authentication (standard auth). See [docs/auth.md](API-Auth).
 
 ---
 
-### GET /v1/token/info
+### POST /v1/token/info
 
 Query token basic information, including metadata, price, social links, risk assessment, and holder statistics.
 
